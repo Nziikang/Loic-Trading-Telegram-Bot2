@@ -1,0 +1,7 @@
+pandas-ta-classic
+yfinance
+requests
+aiohttp
+pandas
+python-telegram-bot==22.5
+openai
